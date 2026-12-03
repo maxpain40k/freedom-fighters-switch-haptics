@@ -121,7 +121,14 @@ The DLL also writes a small status file every 5 s with counters per hook (shots,
 - Melee, landing and mounted guns don't rumble yet.
 - It covers player 1 only.
 
-This isn't an official Autorun change and isn't affiliated with Autorun or IO Interactive. The repo holds only this write-up: no game files and no patched binaries. You need your own copy of the game.
+## Legal notes
+
+- **Independent work.** This is independent interoperability work, done to make the PC release of the game work with Switch controllers. It isn't affiliated with, endorsed by or supported by IO Interactive, Nintendo, Valve, Sony, Microsoft or the Autorun project.
+- **What the repo contains.** Only this write-up. There's no game code, game assets or game files; no patched binaries; and no firmware, keys or system files. Nothing here bypasses copy protection or DRM, and nothing here helps anyone run a game they don't own. To use the method you need your own legally obtained copy of the game.
+- **Addresses and offsets.** They're facts about where things are in the program, included only so others can check the method and reuse it for interoperability. No code from the game is reproduced, apart from the standard 9-byte function prologue that the hook replaces.
+- **Autorun's licence.** Autorun is licensed under LGPL-2.1. The runtime patch was applied to a personal copy and isn't distributed here.
+- **Trademarks.** Freedom Fighters, Nintendo Switch, Joy-Con, Steam, PlayStation 2, Xbox and Windows are trademarks of their respective owners. They're named here only to describe compatibility.
+- **No warranty.** Everything is provided as is. Modifying console software is at your own risk.
 
 ## Credits
 
